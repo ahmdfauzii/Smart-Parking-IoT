@@ -9,7 +9,6 @@ const SUPABASE_KEY = process.env.SUPABASE_ANON_KEY;
   const endpoint = `${SUPABASE_URL}/rest/v1/parking_status?id=eq.1`;
   const headers = {
     apikey: SUPABASE_KEY,
-    Authorization: `Bearer ${SUPABASE_KEY}`,
     "Content-Type": "application/json",
   };
 
