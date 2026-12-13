@@ -95,5 +95,5 @@ function resetSlots() {
   sendCommand("RESET");
 }
 
-setInterval(fetchStatus, 500);
+setInterval(fetchStatus, 1000);
 fetchStatus();
